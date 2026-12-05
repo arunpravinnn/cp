@@ -60,6 +60,7 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 | [0143-reorder-list](https://github.com/arunpravinnn/cp/tree/master/0143-reorder-list) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/arunpravinnn/cp/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/arunpravinnn/cp/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/arunpravinnn/cp/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
 |  |
 | ------- |
@@ -70,6 +71,7 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 | [0020-valid-parentheses](https://github.com/arunpravinnn/cp/tree/master/0020-valid-parentheses) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/arunpravinnn/cp/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/arunpravinnn/cp/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/arunpravinnn/cp/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-reverse-string-prefix](https://github.com/arunpravinnn/cp/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/arunpravinnn/cp/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bracket Sequences
@@ -77,4 +79,8 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 | ------- |
 | [0020-valid-parentheses](https://github.com/arunpravinnn/cp/tree/master/0020-valid-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/arunpravinnn/cp/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/arunpravinnn/cp/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
