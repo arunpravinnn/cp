@@ -25,6 +25,7 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 | [0036-valid-sudoku](https://github.com/arunpravinnn/cp/tree/master/0036-valid-sudoku) |
 | [0238-product-of-array-except-self](https://github.com/arunpravinnn/cp/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/arunpravinnn/cp/tree/master/0704-binary-search) |
+| [3842-toggle-light-bulbs](https://github.com/arunpravinnn/cp/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -33,6 +34,7 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/arunpravinnn/cp/tree/master/0036-valid-sudoku) |
+| [3842-toggle-light-bulbs](https://github.com/arunpravinnn/cp/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -83,4 +85,9 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/arunpravinnn/cp/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/arunpravinnn/cp/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/arunpravinnn/cp/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
