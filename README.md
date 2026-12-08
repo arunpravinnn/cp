@@ -11,10 +11,12 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/arunpravinnn/cp/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/arunpravinnn/cp/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/arunpravinnn/cp/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/arunpravinnn/cp/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -23,6 +25,7 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/arunpravinnn/cp/tree/master/0036-valid-sudoku) |
+| [0200-number-of-islands](https://github.com/arunpravinnn/cp/tree/master/0200-number-of-islands) |
 | [0238-product-of-array-except-self](https://github.com/arunpravinnn/cp/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/arunpravinnn/cp/tree/master/0704-binary-search) |
 | [3842-toggle-light-bulbs](https://github.com/arunpravinnn/cp/tree/master/3842-toggle-light-bulbs) |
@@ -39,6 +42,7 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/arunpravinnn/cp/tree/master/0036-valid-sudoku) |
+| [0200-number-of-islands](https://github.com/arunpravinnn/cp/tree/master/0200-number-of-islands) |
 ## Linked List
 |  |
 | ------- |
@@ -90,4 +94,8 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/arunpravinnn/cp/tree/master/3842-toggle-light-bulbs) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/arunpravinnn/cp/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
