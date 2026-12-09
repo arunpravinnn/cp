@@ -27,6 +27,7 @@ This is a repo that automatically updates with the qns I solve on leetcode - Cre
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/arunpravinnn/cp/tree/master/0036-valid-sudoku) |
+| [0057-insert-interval](https://github.com/arunpravinnn/cp/tree/master/0057-insert-interval) |
 | [0200-number-of-islands](https://github.com/arunpravinnn/cp/tree/master/0200-number-of-islands) |
 | [0238-product-of-array-except-self](https://github.com/arunpravinnn/cp/tree/master/0238-product-of-array-except-self) |
 | [0695-max-area-of-island](https://github.com/arunpravinnn/cp/tree/master/0695-max-area-of-island) |
